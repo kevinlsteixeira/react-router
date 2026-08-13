@@ -11,6 +11,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 32px;
 
     background-color: #FBF4F4;
 }
@@ -59,4 +60,23 @@ button {
     color: #FFFFFF;
 
     cursor: pointer;
+}
+
+.cards {
+    display: flex;
+    gap: 16px;
+    margin: 18px 0;
+    flex-wrap: wrap;
+}
+
+.cards a{
+    width: 100px;
+    height: 100px;
+    background-color: #D7EFF9;
+    color: #0095E5;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
